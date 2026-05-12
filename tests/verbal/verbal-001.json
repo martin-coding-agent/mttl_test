@@ -1,0 +1,37 @@
+{
+  "id": "verbal-001",
+  "name": "Verbal Reasoning Test 1",
+  "type": "verbal",
+  "time_limit": 1320,
+  "questions": [
+    {
+      "id": "v001-q01",
+      "type": "verbal",
+      "passage": "A recent study examined the relationship between sleep duration and workplace productivity. Employees who slept fewer than six hours per night made 37% more errors than those sleeping seven to nine hours. However, employees who slept more than nine hours showed no additional productivity benefit compared to the seven-to-nine-hour group.",
+      "question": "Which of the following conclusions is best supported by the passage?",
+      "options": [
+        "Sleeping more than nine hours is harmful to productivity.",
+        "Seven to nine hours of sleep is sufficient to maximise workplace productivity.",
+        "All employees who sleep fewer than six hours will make errors.",
+        "Sleep is the primary determinant of workplace productivity.",
+        "The study proves a causal link between sleep and error rates."
+      ],
+      "correct": 1,
+      "explanation": "The passage states no additional benefit beyond 7–9 hours, making B the most defensible conclusion. A is too strong (no harm shown). C and D overstate the findings. E confuses correlation with causation."
+    },
+    {
+      "id": "v001-q02",
+      "type": "verbal",
+      "passage": "A recent study examined the relationship between sleep duration and workplace productivity. Employees who slept fewer than six hours per night made 37% more errors than those sleeping seven to nine hours. However, employees who slept more than nine hours showed no additional productivity benefit compared to the seven-to-nine-hour group.",
+      "question": "The word 'benefit' in the passage is closest in meaning to:",
+      "options": [
+        "Disadvantage",
+        "Advantage",
+        "Requirement",
+        "Cost"
+      ],
+      "correct": 1,
+      "explanation": "'Benefit' means advantage or positive outcome in this context."
+    }
+  ]
+}

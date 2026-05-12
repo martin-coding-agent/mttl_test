@@ -1,0 +1,286 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TestFile",
+  "description": "Schema for apt_test JSON test files",
+  "type": "object",
+  "required": ["id", "name", "type", "time_limit", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Must match filename stem, e.g. verbal-001"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "type": "string",
+      "enum": ["verbal", "numerical", "inductive"]
+    },
+    "time_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Time limit in seconds"
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          { "$ref": "#/definitions/VerbalQuestion" },
+          { "$ref": "#/definitions/NumericalQuestion" },
+          { "$ref": "#/definitions/AbstractQuestion" }
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "VerbalQuestion": {
+      "type": "object",
+      "required": ["id", "type", "passage", "question", "options", "correct"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "const": "verbal" },
+        "passage": { "type": "string", "minLength": 1 },
+        "question": { "type": "string", "minLength": 1 },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "explanation": { "type": "string" }
+      }
+    },
+
+    "NumericalQuestion": {
+      "type": "object",
+      "required": ["id", "type", "stimulus", "question", "options", "correct"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "const": "numerical" },
+        "stimulus": { "$ref": "#/definitions/NumericalStimulus" },
+        "question": { "type": "string", "minLength": 1 },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "correct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "explanation": { "type": "string" }
+      }
+    },
+
+    "NumericalStimulus": {
+      "oneOf": [
+        { "$ref": "#/definitions/StimulusText" },
+        { "$ref": "#/definitions/StimulusTable" },
+        { "$ref": "#/definitions/StimulusChart" }
+      ]
+    },
+
+    "StimulusText": {
+      "type": "object",
+      "required": ["kind", "content"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "const": "text" },
+        "content": { "type": "string", "minLength": 1 }
+      }
+    },
+
+    "StimulusTable": {
+      "type": "object",
+      "required": ["kind", "headers", "rows"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "const": "table" },
+        "caption": { "type": "string" },
+        "headers": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        },
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "items": { "type": ["string", "number"] }
+          }
+        }
+      }
+    },
+
+    "StimulusChart": {
+      "type": "object",
+      "required": ["kind", "chart_type", "data"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "const": "chart" },
+        "chart_type": { "enum": ["bar", "line", "pie"] },
+        "title": { "type": "string" },
+        "data": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/ChartDataPoint" }
+        }
+      }
+    },
+
+    "ChartDataPoint": {
+      "type": "object",
+      "required": ["label"],
+      "additionalProperties": { "type": ["string", "number"] },
+      "properties": {
+        "label": { "type": "string" }
+      }
+    },
+
+    "AbstractQuestion": {
+      "type": "object",
+      "required": ["id", "type", "format", "question", "options", "correct"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "const": "inductive" },
+        "format": { "enum": ["matrix", "sequence"] },
+        "question": { "type": "string", "minLength": 1 },
+        "matrix": { "$ref": "#/definitions/MatrixSpec" },
+        "sequence": { "$ref": "#/definitions/SequenceSpec" },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": { "$ref": "#/definitions/AbstractCell" }
+        },
+        "correct": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "explanation": { "type": "string" }
+      }
+    },
+
+    "MatrixSpec": {
+      "type": "object",
+      "required": ["blank_position", "cells"],
+      "additionalProperties": false,
+      "properties": {
+        "blank_position": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2
+          }
+        },
+        "cells": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 8,
+          "items": { "$ref": "#/definitions/MatrixCell" }
+        }
+      }
+    },
+
+    "MatrixCell": {
+      "type": "object",
+      "required": ["position", "elements"],
+      "additionalProperties": false,
+      "properties": {
+        "position": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2
+          }
+        },
+        "elements": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/ShapeElement" }
+        }
+      }
+    },
+
+    "SequenceSpec": {
+      "type": "object",
+      "required": ["items", "blank_index"],
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/AbstractCell" }
+        },
+        "blank_index": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+
+    "AbstractCell": {
+      "type": "object",
+      "required": ["elements"],
+      "additionalProperties": false,
+      "properties": {
+        "elements": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/ShapeElement" }
+        }
+      }
+    },
+
+    "ShapeElement": {
+      "type": "object",
+      "required": ["shape", "fill", "size"],
+      "additionalProperties": false,
+      "properties": {
+        "shape": {
+          "enum": ["circle", "square", "triangle", "diamond", "cross", "arrow", "line", "polygon"]
+        },
+        "sides": {
+          "type": "integer",
+          "minimum": 3,
+          "description": "Required when shape is polygon"
+        },
+        "fill": {
+          "enum": ["solid", "outline", "hatched", "dotted"]
+        },
+        "color": {
+          "enum": ["black", "white", "gray"]
+        },
+        "size": {
+          "enum": ["small", "medium", "large"]
+        },
+        "rotation": {
+          "type": "number"
+        },
+        "position": {
+          "enum": [
+            "center", "top", "bottom", "left", "right",
+            "top-left", "top-right", "bottom-left", "bottom-right"
+          ]
+        }
+      }
+    }
+  }
+}

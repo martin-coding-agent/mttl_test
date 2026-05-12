@@ -1,0 +1,187 @@
+{
+  "id": "numerical-007",
+  "name": "Numerical Reasoning — Live Entertainment & Events (FEVER style)",
+  "type": "numerical",
+  "time_limit": 900,
+  "questions": [
+    {
+      "id": "numerical-007-q01",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Fever Platform — Ticket Sales by City (thousands), 2023",
+        "headers": ["City", "Q1", "Q2", "Q3", "Q4"],
+        "rows": [
+          ["Madrid",    82,  95, 118, 103],
+          ["Barcelona", 74,  88, 107,  97],
+          ["London",   136, 158, 201, 187],
+          ["Paris",     91, 105, 129, 114]
+        ]
+      },
+      "question": "What were London's total ticket sales across all four quarters of 2023?",
+      "options": ["598K", "609K", "714K", "682K"],
+      "correct": 3,
+      "explanation": "136 + 158 = 294 → +201 = 495 → +187 = 682K. Distractor 609K: suma London Q1+Q2+Q3 + Paris Q4 (136+158+201+114), error de fila en el último trimestre."
+    },
+    {
+      "id": "numerical-007-q02",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Fever Platform — Ticket Sales by City (thousands), 2023",
+        "headers": ["City", "Q1", "Q2", "Q3", "Q4"],
+        "rows": [
+          ["Madrid",    82,  95, 118, 103],
+          ["Barcelona", 74,  88, 107,  97],
+          ["London",   136, 158, 201, 187],
+          ["Paris",     91, 105, 129, 114]
+        ]
+      },
+      "question": "By what percentage did Madrid's ticket sales increase from Q1 to Q3 2023?",
+      "options": ["36.0%", "43.9%", "39.5%", "48.8%"],
+      "correct": 1,
+      "explanation": "(118 − 82) / 82 × 100 = 36 / 82 × 100 ≈ 43.9%."
+    },
+    {
+      "id": "numerical-007-q03",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Fever Platform — Ticket Sales by City (thousands), 2023",
+        "headers": ["City", "Q1", "Q2", "Q3", "Q4"],
+        "rows": [
+          ["Madrid",    82,  95, 118, 103],
+          ["Barcelona", 74,  88, 107,  97],
+          ["London",   136, 158, 201, 187],
+          ["Paris",     91, 105, 129, 114]
+        ]
+      },
+      "question": "In Q3 2023, what percentage of total ticket sales across all four cities did London represent?",
+      "options": ["36.2%", "32.8%", "34.1%", "38.4%"],
+      "correct": 0,
+      "explanation": "Q3 total = 118 + 107 + 201 + 129 = 555K. London share = 201 / 555 × 100 ≈ 36.2%."
+    },
+    {
+      "id": "numerical-007-q04",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "line",
+        "title": "Fever App — Monthly Active Users (thousands), H1 2024",
+        "data": [
+          { "label": "Jan", "MAU": 890 },
+          { "label": "Feb", "MAU": 920 },
+          { "label": "Mar", "MAU": 985 },
+          { "label": "Apr", "MAU": 940 },
+          { "label": "May", "MAU": 1020 },
+          { "label": "Jun", "MAU": 1105 }
+        ]
+      },
+      "question": "In which month did Fever's Monthly Active Users show the largest increase compared to the previous month?",
+      "options": ["February", "March", "June", "May"],
+      "correct": 2,
+      "explanation": "Monthly changes: Feb +30K, Mar +65K, Apr −45K, May +80K, Jun +85K. June had the largest increase (+85K)."
+    },
+    {
+      "id": "numerical-007-q05",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "line",
+        "title": "Fever App — Monthly Active Users (thousands), H1 2024",
+        "data": [
+          { "label": "Jan", "MAU": 890 },
+          { "label": "Feb", "MAU": 920 },
+          { "label": "Mar", "MAU": 985 },
+          { "label": "Apr", "MAU": 940 },
+          { "label": "May", "MAU": 1020 },
+          { "label": "Jun", "MAU": 1105 }
+        ]
+      },
+      "question": "If the absolute growth from May to June continues into July, what would be Fever's projected MAU count in July?",
+      "options": ["1,190K", "1,150K", "1,170K", "1,210K"],
+      "correct": 0,
+      "explanation": "May→Jun growth = 1,105 − 1,020 = 85K. Projected Jul = 1,105 + 85 = 1,190K."
+    },
+    {
+      "id": "numerical-007-q06",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Fever Premium Events — Promotional Pricing",
+        "headers": ["Event", "List Price (€)", "Discount"],
+        "rows": [
+          ["Candlelight Concert",       35, "20%"],
+          ["Immersive Art Exhibition",  28, "15%"],
+          ["Rooftop Cinema Experience", 22, "10%"],
+          ["Secret Supper Club",        65, "25%"]
+        ]
+      },
+      "question": "What is the promotional ticket price for the Secret Supper Club?",
+      "options": ["€52.00", "€46.25", "€81.25", "€48.75"],
+      "correct": 3,
+      "explanation": "€65 × (1 − 0.25) = €65 × 0.75 = €48.75. Distractor €52.00: aplicar el 20% de Candlelight a Secret Supper (65×0.80). Distractor €81.25: sumar el descuento en lugar de restarlo (65×1.25)."
+    },
+    {
+      "id": "numerical-007-q07",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "A Fever Candlelight Concert at a 400-seat venue runs across two consecutive weekends (Saturday and Sunday only). Saturday occupancy averages 90% and Sunday occupancy averages 70%. The standard ticket price is €32. The venue charges a flat operational fee of €1,800 per weekend."
+      },
+      "question": "What is Fever's net revenue from ticket sales after deducting all venue fees across both weekends?",
+      "options": ["€33,760", "€40,960", "€37,360", "€39,160"],
+      "correct": 2,
+      "explanation": "Revenue per weekend: Sat (400×0.90×€32 = €11,520) + Sun (400×0.70×€32 = €8,960) = €20,480. Both weekends: €20,480×2 = €40,960. Venue fees: €1,800×2 = €3,600. Net = €40,960 − €3,600 = €37,360. Distractor €39,160: descontar solo 1 fee (40,960−1,800). Distractor €33,760: aplicar la fee por show en lugar de por weekend (4×€1,800=€7,200; 40,960−7,200)."
+    },
+    {
+      "id": "numerical-007-q08",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Fever Event P&L by Category, Q4 2023",
+        "headers": ["Category", "Revenue (€K)", "Operating Cost (€K)"],
+        "rows": [
+          ["Music & Concerts",      285, 199],
+          ["Immersive Experiences", 148,  89],
+          ["Gastronomy",             94,  61],
+          ["Family & Kids",          71,  49]
+        ]
+      },
+      "question": "Which event category achieved the highest profit margin in Q4 2023?",
+      "options": ["Music & Concerts", "Immersive Experiences", "Gastronomy", "Family & Kids"],
+      "correct": 1,
+      "explanation": "Profit margins: Music (86/285 = 30.2%), Immersive (59/148 = 39.9%), Gastronomy (33/94 = 35.1%), Family (22/71 = 31.0%). Immersive Experiences had the highest margin at 39.9%."
+    },
+    {
+      "id": "numerical-007-q09",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Fever User Acquisition Channels, Q1 2024",
+        "headers": ["Channel", "New Users", "Cost Per Acquisition (€)"],
+        "rows": [
+          ["Social Media Ads",  15000,  7.80],
+          ["Paid Search",        6000, 13.50],
+          ["Email Campaigns",    4000,  3.20]
+        ]
+      },
+      "question": "What was the overall weighted average CPA across all acquisition channels in Q1 2024?",
+      "options": ["€8.43", "€7.80", "€8.17", "€8.65"],
+      "correct": 0,
+      "explanation": "Total spend: (15,000×€7.80) + (6,000×€13.50) + (4,000×€3.20) = €117,000 + €81,000 + €12,800 = €210,800. Total users: 25,000. Weighted CPA = €210,800 / 25,000 = €8.43. (Simple average €8.17 ignores the different channel volumes.)"
+    },
+    {
+      "id": "numerical-007-q10",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "Fever's Gross Merchandise Value (GMV) grew from €95 million in 2019 to €210 million in 2023."
+      },
+      "question": "What was Fever's approximate Compound Annual Growth Rate (CAGR) in GMV between 2019 and 2023?",
+      "options": ["17.2%", "24.2%", "30.3%", "21.9%"],
+      "correct": 3,
+      "explanation": "CAGR = (210/95)^(1/4) − 1. 210/95 ≈ 2.2105. 2.2105^0.5 ≈ 1.4868; 1.4868^0.5 ≈ 1.2194. CAGR ≈ 21.9%. Distractor 17.2%: usar n=5 años en lugar de 4 ((210/95)^(1/5)−1). Distractor 30.3%: AAR simple ((210/95−1)/4×100 = 121%/4), confunde CAGR con media aritmética anual."
+    }
+  ]
+}

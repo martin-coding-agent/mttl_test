@@ -1,0 +1,110 @@
+{
+  "id": "numerical-004",
+  "name": "Numerical Reasoning Test 4 - Advanced",
+  "type": "numerical",
+  "time_limit": 900,
+  "questions": [
+    {
+      "id": "numerical-004-q01",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "TechCorp Financial Summary (USD millions)",
+        "headers": ["Year", "Revenue", "Cost of Goods", "Operating Exp", "Current Assets", "Current Liabilities", "Total Assets"],
+        "rows": [
+          ["2020", 450, 280, 85, 120, 95, 580],
+          ["2021", 520, 320, 92, 135, 110, 640],
+          ["2022", 610, 375, 105, 150, 125, 720],
+          ["2023", 685, 420, 118, 165, 140, 810],
+          ["2024", 780, 480, 130, 185, 155, 920]
+        ]
+      },
+      "question": "What was the total revenue growth (in absolute USD millions) from 2020 to 2024?",
+      "options": ["330 million", "340 million", "320 million", "350 million"],
+      "correct": 0,
+      "explanation": "Revenue 2020 = 450M. Revenue 2024 = 780M. Absolute growth = 780 - 450 = 330 million USD."
+    },
+    {
+      "id": "numerical-004-q05",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "line",
+        "title": "Monthly Active Users (thousands)",
+        "data": [
+          { "label": "Jan", "Platform A": 120, "Platform B": 85 },
+          { "label": "Feb", "Platform A": 135, "Platform B": 92 },
+          { "label": "Mar", "Platform A": 155, "Platform B": 98 },
+          { "label": "Apr", "Platform A": 180, "Platform B": 105 },
+          { "label": "May", "Platform A": 210, "Platform B": 112 },
+          { "label": "Jun", "Platform A": 245, "Platform B": 120 },
+          { "label": "Jul", "Platform A": 285, "Platform B": 128 },
+          { "label": "Aug", "Platform A": 330, "Platform B": 136 }
+        ]
+      },
+      "question": "What is the difference in percentage growth rates between Platform A and Platform B from Jan to Aug (in percentage points)?",
+      "options": ["110 pp", "115 pp", "120 pp", "125 pp"],
+      "correct": 1,
+      "explanation": "Platform A growth = (330-120)/120 * 100 = 175%. Platform B growth = (136-85)/85 * 100 = 60%. Difference = 175 - 60 = 115 percentage points."
+    },
+    {
+      "id": "numerical-004-q06",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Investment Portfolio - Q3 2024",
+        "headers": ["Asset", "Amount Invested (USD)", "Annual Return Rate (%)"],
+        "rows": [
+          ["Government Bonds", 50000, 3.5],
+          ["Corporate Bonds", 75000, 5.2],
+          ["Large Cap Stocks", 120000, 8.7],
+          ["Small Cap Stocks", 45000, 11.4],
+          ["Real Estate Fund", 60000, 7.8]
+        ]
+      },
+      "question": "What is the weighted average return rate of the entire portfolio? Express as percentage rounded to two decimal places.",
+      "options": ["6.87%", "7.24%", "7.40%", "7.91%"],
+      "correct": 2,
+      "explanation": "Total invested = 350,000. Weighted returns: 50,000×0.035=1,750; 75,000×0.052=3,900; 120,000×0.087=10,440; 45,000×0.114=5,130; 60,000×0.078=4,680. Sum = 25,900. Weighted avg = 25,900 / 350,000 × 100 = 7.40%."
+    },
+    {
+      "id": "numerical-004-q09",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Economic Indicators by Country (2023)",
+        "headers": ["Country", "Nominal GDP Growth (%)", "Inflation Rate (%)", "Population (millions)"],
+        "rows": [
+          ["USA", 6.2, 4.1, 332],
+          ["Germany", 3.8, 5.7, 84],
+          ["Japan", 2.1, 3.2, 125],
+          ["Brazil", 8.5, 12.4, 216],
+          ["India", 11.3, 6.8, 1428]
+        ]
+      },
+      "question": "What is the real GDP growth rate for Brazil after adjusting for inflation? Formula: (1 + nominal) / (1 + inflation) - 1. Round to two decimal places.",
+      "options": ["-3.47%", "-2.87%", "-2.15%", "-1.63%"],
+      "correct": 0,
+      "explanation": "Nominal = 8.5% = 0.085, Inflation = 12.4% = 0.124. Real = (1.085)/(1.124) - 1 = 0.9653 - 1 = -0.0347 = -3.47%."
+    },
+    {
+      "id": "numerical-004-q10",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Product Sales and Margins - Q2 2024",
+        "headers": ["Product", "Units Sold", "Revenue per Unit (USD)", "Cost per Unit (USD)"],
+        "rows": [
+          ["Product A", 2500, 45, 28],
+          ["Product B", 1800, 68, 42],
+          ["Product C", 3200, 35, 22],
+          ["Product D", 950, 120, 75]
+        ]
+      },
+      "question": "What is the overall profit margin (total profit / total revenue * 100) for all products? Round to two decimal places.",
+      "options": ["35.78%", "36.42%", "37.15%", "37.68%"],
+      "correct": 3,
+      "explanation": "Product A: Rev=112500, Cost=70000, Profit=42500. B: Rev=122400, Cost=75600, Profit=46800. C: Rev=112000, Cost=70400, Profit=41600. D: Rev=114000, Cost=71250, Profit=42750. Total Rev=460900, Total Profit=173650. Margin=173650/460900*100=37.68%."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "numerical-003",
+  "name": "Numerical Reasoning Test 3",
+  "type": "numerical",
+  "time_limit": 1320,
+  "questions": [
+    {
+      "id": "n003-q01",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Quarterly Revenue by Region (€ millions)",
+        "headers": ["Quarter", "North", "South", "East"],
+        "rows": [
+          ["Q1", 120, 95, 80],
+          ["Q2", 134, 102, 88],
+          ["Q3", 128, 110, 92],
+          ["Q4", 142, 108, 99]
+        ]
+      },
+      "question": "What was the total annual revenue for the South region?",
+      "options": ["405 million", "425 million", "435 million", "415 million"],
+      "correct": 3,
+      "explanation": "South total = 95 + 102 + 110 + 108 = 415 million euros."
+    },
+    {
+      "id": "n003-q02",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Quarterly Revenue by Region (€ millions)",
+        "headers": ["Quarter", "North", "South", "East"],
+        "rows": [
+          ["Q1", 120, 95, 80],
+          ["Q2", 134, 102, 88],
+          ["Q3", 128, 110, 92],
+          ["Q4", 142, 108, 99]
+        ]
+      },
+      "question": "What was the percentage increase in East revenue from Q1 to Q4?",
+      "options": ["19.00%", "21.11%", "23.75%", "26.39%"],
+      "correct": 2,
+      "explanation": "Increase = 99 - 80 = 19. Percentage increase = (19 / 80) x 100 = 23.75%."
+    },
+    {
+      "id": "n003-q03",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Quarterly Revenue by Region (€ millions)",
+        "headers": ["Quarter", "North", "South", "East"],
+        "rows": [
+          ["Q1", 120, 95, 80],
+          ["Q2", 134, 102, 88],
+          ["Q3", 128, 110, 92],
+          ["Q4", 142, 108, 99]
+        ]
+      },
+      "question": "Which region had the smallest range between its highest and lowest quarterly revenue?",
+      "options": ["North", "South", "East", "North and East"],
+      "correct": 1,
+      "explanation": "North range = 142 - 120 = 22. South range = 110 - 95 = 15. East range = 99 - 80 = 19. The smallest range is South (15)."
+    },
+    {
+      "id": "n003-q04",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "line",
+        "title": "Monthly Support Tickets Resolved",
+        "data": [
+          { "label": "Jan", "Team A": 40, "Team B": 33 },
+          { "label": "Feb", "Team A": 45, "Team B": 37 },
+          { "label": "Mar", "Team A": 51, "Team B": 44 },
+          { "label": "Apr", "Team A": 56, "Team B": 49 },
+          { "label": "May", "Team A": 60, "Team B": 55 },
+          { "label": "Jun", "Team A": 67, "Team B": 61 }
+        ]
+      },
+      "question": "In which month did Team B record the largest increase compared to the previous month?",
+      "options": ["March", "February", "May", "June"],
+      "correct": 0,
+      "explanation": "Team B month-to-month increases are: Feb +4, Mar +7, Apr +5, May +6, Jun +6. The largest increase is +7 in March."
+    },
+    {
+      "id": "n003-q05",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "line",
+        "title": "Monthly Support Tickets Resolved",
+        "data": [
+          { "label": "Jan", "Team A": 40, "Team B": 33 },
+          { "label": "Feb", "Team A": 45, "Team B": 37 },
+          { "label": "Mar", "Team A": 51, "Team B": 44 },
+          { "label": "Apr", "Team A": 56, "Team B": 49 },
+          { "label": "May", "Team A": 60, "Team B": 55 },
+          { "label": "Jun", "Team A": 67, "Team B": 61 }
+        ]
+      },
+      "question": "In which month was the gap between Team A and Team B smallest?",
+      "options": ["March", "April", "May", "June"],
+      "correct": 2,
+      "explanation": "Gap (A - B) by month: Jan 7, Feb 8, Mar 7, Apr 7, May 5, Jun 6. The smallest gap is 5 in May."
+    },
+    {
+      "id": "n003-q06",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "line",
+        "title": "Monthly Support Tickets Resolved",
+        "data": [
+          { "label": "Jan", "Team A": 40, "Team B": 33 },
+          { "label": "Feb", "Team A": 45, "Team B": 37 },
+          { "label": "Mar", "Team A": 51, "Team B": 44 },
+          { "label": "Apr", "Team A": 56, "Team B": 49 },
+          { "label": "May", "Team A": 60, "Team B": 55 },
+          { "label": "Jun", "Team A": 67, "Team B": 61 }
+        ]
+      },
+      "question": "What was Team A's cumulative total by the end of April?",
+      "options": ["190", "192", "196", "186"],
+      "correct": 1,
+      "explanation": "Cumulative total through April = Jan + Feb + Mar + Apr = 40 + 45 + 51 + 56 = 192."
+    },
+    {
+      "id": "n003-q07",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "A van travels 180 km in 3 hours. It then travels at 70 km/h for 2 hours, and finally at 60 km/h for 1.5 hours."
+      },
+      "question": "What is the total distance traveled by the van?",
+      "options": ["395 km", "400 km", "420 km", "410 km"],
+      "correct": 3,
+      "explanation": "First leg distance = 180 km. Second leg = 70 x 2 = 140 km. Third leg = 60 x 1.50 = 90 km. Total distance = 180 + 140 + 90 = 410 km."
+    },
+    {
+      "id": "n003-q08",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "A van travels 180 km in 3 hours. It then travels at 70 km/h for 2 hours, and finally at 60 km/h for 1.5 hours."
+      },
+      "question": "What was the van's average speed over the whole journey?",
+      "options": ["63.08 km/h", "61.54 km/h", "65.00 km/h", "68.33 km/h"],
+      "correct": 0,
+      "explanation": "From the journey, total distance = 410 km. Total time = 3 + 2 + 1.50 = 6.50 hours. Average speed = 410 / 6.50 = 63.08 km/h."
+    },
+    {
+      "id": "n003-q09",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Annual Subscription Revenue (€ millions)",
+        "headers": ["Year", "Revenue"],
+        "rows": [
+          ["2021", 50],
+          ["2022", 58],
+          ["2023", 67],
+          ["2024", 76]
+        ]
+      },
+      "question": "What is the CAGR of revenue from 2021 to 2024?",
+      "options": ["12.40%", "16.70%", "14.98%", "18.00%"],
+      "correct": 2,
+      "explanation": "CAGR = (Final / Initial)^(1/n) - 1 = (76 / 50)^(1/3) - 1 = 0.14978. In percentage terms this is 14.98%."
+    },
+    {
+      "id": "n003-q10",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "An investment portfolio returned 9% nominally over one year, while inflation was 3.5%."
+      },
+      "question": "What was the real return for the year?",
+      "options": ["5.00%", "5.31%", "5.50%", "4.50%"],
+      "correct": 1,
+      "explanation": "Real return = (1 + nominal) / (1 + inflation) - 1 = 1.09 / 1.035 - 1 = 0.05314, which is 5.31%."
+    }
+  ]
+}

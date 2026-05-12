@@ -1,0 +1,203 @@
+{
+  "id": "numerical-002",
+  "name": "Numerical Reasoning Test 2",
+  "type": "numerical",
+  "time_limit": 1320,
+  "questions": [
+    {
+      "id": "n002-q01",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Company Quarterly Revenue (€ millions)",
+        "headers": ["Quarter", "3Color", "GreenWave", "BlueTech"],
+        "rows": [
+          ["Q1", 125, 98, 203],
+          ["Q2", 142, 115, 218],
+          ["Q3", 131, 105, 199],
+          ["Q4", 158, 132, 245]
+        ]
+      },
+      "question": "What was the total annual revenue for 3Color?",
+      "options": ["546 million", "556 million", "536 million", "566 million"],
+      "correct": 1,
+      "explanation": "125 + 142 + 131 + 158 = 556 million euros"
+    },
+    {
+      "id": "n002-q02",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Company Quarterly Revenue (€ millions)",
+        "headers": ["Quarter", "3Color", "GreenWave", "BlueTech"],
+        "rows": [
+          ["Q1", 125, 98, 203],
+          ["Q2", 142, 115, 218],
+          ["Q3", 131, 105, 199],
+          ["Q4", 158, 132, 245]
+        ]
+      },
+      "question": "Which company had the smallest revenue difference between its highest and lowest quarter?",
+      "options": ["3Color", "GreenWave", "BlueTech", "3Color and GreenWave"],
+      "correct": 0,
+      "explanation": "3Color: 158-125=33, GreenWave: 132-98=34, BlueTech: 245-199=46. 3Color has smallest difference (33)."
+    },
+    {
+      "id": "n002-q03",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "bar",
+        "title": "Production Output by Factory (units)",
+        "data": [
+          {"label": "Factory A", "2023": 2400, "2024": 2800},
+          {"label": "Factory B", "2023": 1900, "2024": 2100},
+          {"label": "Factory C", "2023": 3200, "2024": 3500},
+          {"label": "Factory D", "2023": 1600, "2024": 1800}
+        ]
+      },
+      "question": "Which factory had the largest absolute increase in production from 2023 to 2024?",
+      "options": ["Factory A", "Factory B", "Factory C", "Factory D"],
+      "correct": 0,
+      "explanation": "Factory A: 2800-2400=400, B: 200, C: 300, D: 200. Factory A increased by 400 units."
+    },
+    {
+      "id": "n002-q04",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "bar",
+        "title": "Production Output by Factory (units)",
+        "data": [
+          {"label": "Factory A", "2023": 2400, "2024": 2800},
+          {"label": "Factory B", "2023": 1900, "2024": 2100},
+          {"label": "Factory C", "2023": 3200, "2024": 3500},
+          {"label": "Factory D", "2023": 1600, "2024": 1800}
+        ]
+      },
+      "question": "What was the total production across all factories in 2024?",
+      "options": ["10000", "10200", "10400", "10600"],
+      "correct": 1,
+      "explanation": "2800 + 2100 + 3500 + 1800 = 10200 units"
+    },
+    {
+      "id": "n002-q05",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Product Pricing and Discounts (€)",
+        "headers": ["Product", "List Price", "Discount %", "Net Price"],
+        "rows": [
+          ["Alpha", 250, 12, 220],
+          ["Beta", 400, 15, 340],
+          ["Gamma", 320, 10, 288],
+          ["Delta", 550, 20, 440]
+        ]
+      },
+      "question": "What is the net price of Product Beta after discount?",
+      "options": ["340", "344", "356", "360"],
+      "correct": 0,
+      "explanation": "400 - (400 × 0.15) = 400 - 60 = 340 euros"
+    },
+    {
+      "id": "n002-q06",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Product Pricing and Discounts (€)",
+        "headers": ["Product", "List Price", "Discount %", "Net Price"],
+        "rows": [
+          ["Alpha", 250, 12, 220],
+          ["Beta", 400, 15, 340],
+          ["Gamma", 320, 10, 288],
+          ["Delta", 550, 20, 440]
+        ]
+      },
+      "question": "Which product has the highest net price?",
+      "options": ["Alpha", "Beta", "Gamma", "Delta"],
+      "correct": 3,
+      "explanation": "Alpha: 220, Beta: 340, Gamma: 288, Delta: 440. Delta has highest net price at 440 euros."
+    },
+    {
+      "id": "n002-q07",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "pie",
+        "title": "Market Share by Company",
+        "data": [
+          {"label": "Company X", "Share": 35},
+          {"label": "Company Y", "Share": 25},
+          {"label": "Company Z", "Share": 22},
+          {"label": "Others", "Share": 18}
+        ]
+      },
+      "question": "If the total market size is 200 million euros, what is Company Y's market size in million euros?",
+      "options": ["40", "45", "50", "55"],
+      "correct": 2,
+      "explanation": "25% of 200 million = 0.25 × 200 = 50 million euros"
+    },
+    {
+      "id": "n002-q08",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "A train travels 360 km in 4 hours. It then increases its speed by 15 km/h and travels for another 3 hours."
+      },
+      "question": "What is the total distance traveled by the train?",
+      "options": ["630 km", "655 km", "675 km", "695 km"],
+      "correct": 2,
+      "explanation": "Initial speed: 360/4 = 90 km/h. New speed: 90 + 15 = 105 km/h. Second leg distance: 105 × 3 = 315 km. Total: 360 + 315 = 675 km"
+    },
+    {
+      "id": "n002-q09",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "A train travels 360 km in 4 hours. It then increases its speed by 15 km/h and travels for another 3 hours."
+      },
+      "question": "What was the train's average speed over the entire journey?",
+      "options": ["90.00 km/h", "95.00 km/h", "96.43 km/h", "105.00 km/h"],
+      "correct": 2,
+      "explanation": "Total distance: 360 + 315 = 675 km. Total time: 4 + 3 = 7 hours. Average speed: 675/7 = 96.43 km/h"
+    },
+    {
+      "id": "n002-q10",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Investment Portfolio Allocation",
+        "headers": ["Asset", "Amount (€)", "Annual Return %"],
+        "rows": [
+          ["Stocks", 50000, 8],
+          ["Bonds", 30000, 4],
+          ["Real Estate", 40000, 6],
+          ["Cash", 20000, 2]
+        ]
+      },
+      "question": "What is the total annual return from the entire portfolio?",
+      "options": ["7600", "8000", "8400", "8800"],
+      "correct": 1,
+      "explanation": "Stocks: 50000×0.08=4000, Bonds: 30000×0.04=1200, Real Estate: 40000×0.06=2400, Cash: 20000×0.02=400. Total: 4000+1200+2400+400 = 8000 euros"
+    },
+    {
+      "id": "n002-q11",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Investment Portfolio Allocation",
+        "headers": ["Asset", "Amount (€)", "Annual Return %"],
+        "rows": [
+          ["Stocks", 50000, 8],
+          ["Bonds", 30000, 4],
+          ["Real Estate", 40000, 6],
+          ["Cash", 20000, 2]
+        ]
+      },
+      "question": "What percentage of the total portfolio is invested in Stocks?",
+      "options": ["33.33%", "35.71%", "40.00%", "45.00%"],
+      "correct": 1,
+      "explanation": "Total portfolio: 50000+30000+40000+20000 = 140000. Stocks percentage: (50000/140000) × 100 = 35.71%"
+    }
+  ]
+}

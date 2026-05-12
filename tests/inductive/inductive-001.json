@@ -1,0 +1,129 @@
+{
+  "id": "inductive-001",
+  "name": "Inductive Reasoning Test 1",
+  "type": "inductive",
+  "time_limit": 960,
+  "questions": [
+    {
+      "id": "i001-q01",
+      "type": "inductive",
+      "format": "matrix",
+      "question": "Which figure completes the matrix?",
+      "matrix": {
+        "blank_position": [2, 2],
+        "cells": [
+          {
+            "position": [0, 0],
+            "elements": [
+              { "shape": "circle", "fill": "solid", "size": "large" }
+            ]
+          },
+          {
+            "position": [0, 1],
+            "elements": [
+              { "shape": "circle", "fill": "solid", "size": "large" },
+              { "shape": "circle", "fill": "outline", "size": "small", "position": "top-right" }
+            ]
+          },
+          {
+            "position": [0, 2],
+            "elements": [
+              { "shape": "circle", "fill": "solid", "size": "large" },
+              { "shape": "circle", "fill": "outline", "size": "small", "position": "top-right" },
+              { "shape": "circle", "fill": "outline", "size": "small", "position": "bottom-right" }
+            ]
+          },
+          {
+            "position": [1, 0],
+            "elements": [
+              { "shape": "square", "fill": "solid", "size": "large" }
+            ]
+          },
+          {
+            "position": [1, 1],
+            "elements": [
+              { "shape": "square", "fill": "solid", "size": "large" },
+              { "shape": "square", "fill": "outline", "size": "small", "position": "top-right" }
+            ]
+          },
+          {
+            "position": [1, 2],
+            "elements": [
+              { "shape": "square", "fill": "solid", "size": "large" },
+              { "shape": "square", "fill": "outline", "size": "small", "position": "top-right" },
+              { "shape": "square", "fill": "outline", "size": "small", "position": "bottom-right" }
+            ]
+          },
+          {
+            "position": [2, 0],
+            "elements": [
+              { "shape": "triangle", "fill": "solid", "size": "large" }
+            ]
+          },
+          {
+            "position": [2, 1],
+            "elements": [
+              { "shape": "triangle", "fill": "solid", "size": "large" },
+              { "shape": "triangle", "fill": "outline", "size": "small", "position": "top-right" }
+            ]
+          }
+        ]
+      },
+      "options": [
+        {
+          "elements": [
+            { "shape": "triangle", "fill": "solid", "size": "large" },
+            { "shape": "triangle", "fill": "outline", "size": "small", "position": "top-right" },
+            { "shape": "triangle", "fill": "outline", "size": "small", "position": "bottom-right" }
+          ]
+        },
+        {
+          "elements": [
+            { "shape": "triangle", "fill": "outline", "size": "large" },
+            { "shape": "triangle", "fill": "outline", "size": "small", "position": "top-right" },
+            { "shape": "triangle", "fill": "outline", "size": "small", "position": "bottom-right" }
+          ]
+        },
+        {
+          "elements": [
+            { "shape": "triangle", "fill": "solid", "size": "large" },
+            { "shape": "circle", "fill": "outline", "size": "small", "position": "top-right" },
+            { "shape": "circle", "fill": "outline", "size": "small", "position": "bottom-right" }
+          ]
+        },
+        {
+          "elements": [
+            { "shape": "triangle", "fill": "solid", "size": "large" },
+            { "shape": "triangle", "fill": "solid", "size": "small", "position": "top-right" },
+            { "shape": "triangle", "fill": "solid", "size": "small", "position": "bottom-right" }
+          ]
+        }
+      ],
+      "correct": 0,
+      "explanation": "Each row uses the same base shape. Each column adds one more small outline copy. Position [2,2] needs a large solid triangle + two small outline triangles."
+    },
+    {
+      "id": "i001-q02",
+      "type": "inductive",
+      "format": "sequence",
+      "question": "Which figure continues the sequence?",
+      "sequence": {
+        "blank_index": 4,
+        "items": [
+          { "elements": [{ "shape": "polygon", "sides": 3, "fill": "solid", "size": "medium" }] },
+          { "elements": [{ "shape": "polygon", "sides": 4, "fill": "solid", "size": "medium" }] },
+          { "elements": [{ "shape": "polygon", "sides": 5, "fill": "solid", "size": "medium" }] },
+          { "elements": [{ "shape": "polygon", "sides": 6, "fill": "solid", "size": "medium" }] }
+        ]
+      },
+      "options": [
+        { "elements": [{ "shape": "polygon", "sides": 7, "fill": "solid", "size": "medium" }] },
+        { "elements": [{ "shape": "polygon", "sides": 6, "fill": "solid", "size": "medium" }] },
+        { "elements": [{ "shape": "polygon", "sides": 8, "fill": "outline", "size": "medium" }] },
+        { "elements": [{ "shape": "circle", "fill": "solid", "size": "medium" }] }
+      ],
+      "correct": 0,
+      "explanation": "Each figure adds one side: 3→4→5→6→7. The fifth item is a heptagon (7 sides)."
+    }
+  ]
+}

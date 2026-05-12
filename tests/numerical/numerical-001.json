@@ -1,0 +1,67 @@
+{
+  "id": "numerical-001",
+  "name": "Numerical Reasoning Test 1",
+  "type": "numerical",
+  "time_limit": 1320,
+  "questions": [
+    {
+      "id": "n001-q01",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Annual Sales by Region (€ thousands)",
+        "headers": ["Region", "2021", "2022", "2023"],
+        "rows": [
+          ["North", 420, 460, 510],
+          ["South", 310, 295, 340],
+          ["East",  180, 210, 230],
+          ["West",  530, 555, 580]
+        ]
+      },
+      "question": "What was the percentage increase in East region sales from 2021 to 2023?",
+      "options": ["16.67%", "22.22%", "27.78%", "33.33%", "50.00%"],
+      "correct": 2,
+      "explanation": "(230 - 180) / 180 × 100 = 27.78%"
+    },
+    {
+      "id": "n001-q02",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "bar",
+        "title": "Monthly Website Visitors (thousands)",
+        "data": [
+          { "label": "Jan", "Visitors": 45 },
+          { "label": "Feb", "Visitors": 52 },
+          { "label": "Mar", "Visitors": 61 },
+          { "label": "Apr", "Visitors": 58 },
+          { "label": "May", "Visitors": 74 },
+          { "label": "Jun", "Visitors": 83 }
+        ]
+      },
+      "question": "In which month did visitor numbers increase most compared to the previous month?",
+      "options": ["February", "March", "April", "May", "June"],
+      "correct": 3,
+      "explanation": "May saw an increase of 16k (from 58 to 74), the largest single-month increase."
+    },
+    {
+      "id": "n001-q03",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "line",
+        "title": "Quarterly Revenue by Product Line (€M)",
+        "data": [
+          { "label": "Q1", "Product A": 12, "Product B": 8 },
+          { "label": "Q2", "Product A": 15, "Product B": 11 },
+          { "label": "Q3", "Product A": 14, "Product B": 13 },
+          { "label": "Q4", "Product A": 18, "Product B": 16 }
+        ]
+      },
+      "question": "In which quarter was the gap between Product A and Product B revenue the smallest?",
+      "options": ["Q1", "Q2", "Q3", "Q4"],
+      "correct": 2,
+      "explanation": "Q3 gap = 14−13 = 1, the smallest gap between Product A and B."
+    }
+  ]
+}

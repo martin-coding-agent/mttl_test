@@ -1,0 +1,181 @@
+{
+  "id": "numerical-006",
+  "name": "Numerical Reasoning Test 6",
+  "type": "numerical",
+  "time_limit": 900,
+  "questions": [
+    {
+      "id": "n006-q01",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Regional Sales Data (€M)",
+        "headers": ["Region", "Q1", "Q2", "Q3", "Q4"],
+        "rows": [
+          ["North", 45, 52, 48, 55],
+          ["South", 38, 41, 44, 42],
+          ["East", 62, 58, 65, 70],
+          ["West", 35, 37, 36, 40]
+        ]
+      },
+      "question": "What is the total sales for the North region across all quarters?",
+      "options": ["195M", "210M", "200M", "205M"],
+      "correct": 2,
+      "explanation": "Total North sales = Q1 + Q2 + Q3 + Q4 = 45 + 52 + 48 + 55 = 200M."
+    },
+    {
+      "id": "n006-q02",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Regional Sales Data (€M)",
+        "headers": ["Region", "Q1", "Q2", "Q3", "Q4"],
+        "rows": [
+          ["North", 45, 52, 48, 55],
+          ["South", 38, 41, 44, 42],
+          ["East", 62, 58, 65, 70],
+          ["West", 35, 37, 36, 40]
+        ]
+      },
+      "question": "What percentage of total company sales did the East region represent in Q4? (Round to 1 decimal place)",
+      "options": ["32.1%", "33.8%", "34.5%", "35.0%"],
+      "correct": 1,
+      "explanation": "Total Q4 sales = 55 + 42 + 70 + 40 = 207M. East Q4 = 70M. Percentage = 70 / 207 × 100 = 33.816...% ≈ 33.8%."
+    },
+    {
+      "id": "n006-q03",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Regional Sales Data (€M)",
+        "headers": ["Region", "Q1", "Q2", "Q3", "Q4"],
+        "rows": [
+          ["North", 45, 52, 48, 55],
+          ["South", 38, 41, 44, 42],
+          ["East", 62, 58, 65, 70],
+          ["West", 35, 37, 36, 40]
+        ]
+      },
+      "question": "What was the percentage increase in sales for the South region from Q1 to Q4?",
+      "options": ["8.2%", "12.1%", "9.8%", "10.5%"],
+      "correct": 3,
+      "explanation": "South Q1 = 38M, Q4 = 42M. Increase = (42 - 38) / 38 × 100 = 4 / 38 × 100 = 10.526...% ≈ 10.5%."
+    },
+    {
+      "id": "n006-q04",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "bar",
+        "title": "Monthly Website Visitors (K)",
+        "data": [
+          {"label": "Jan", "visitors": 120},
+          {"label": "Feb", "visitors": 135},
+          {"label": "Mar", "visitors": 150},
+          {"label": "Apr", "visitors": 145},
+          {"label": "May", "visitors": 160},
+          {"label": "Jun", "visitors": 175}
+        ]
+      },
+      "question": "If the average conversion rate is 2.5% and the average order value is €45, what was the total revenue in Q2 (Apr-Jun)?",
+      "options": ["€585,000", "€540,000", "€510,000", "€495,000"],
+      "correct": 1,
+      "explanation": "Q2 visitors = 145K + 160K + 175K = 480K = 480,000. Conversions = 480,000 × 2.5% = 12,000. Revenue = 12,000 × €45 = €540,000."
+    },
+    {
+      "id": "n006-q05",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "bar",
+        "title": "Monthly Website Visitors (K)",
+        "data": [
+          {"label": "Jan", "visitors": 120},
+          {"label": "Feb", "visitors": 135},
+          {"label": "Mar", "visitors": 150},
+          {"label": "Apr", "visitors": 145},
+          {"label": "May", "visitors": 160},
+          {"label": "Jun", "visitors": 175}
+        ]
+      },
+      "question": "What was the average monthly visitors for the entire first half of 2024 (Jan-Jun)?",
+      "options": ["150.0K", "142.5K", "147.5K", "145.0K"],
+      "correct": 2,
+      "explanation": "Total visitors = 120 + 135 + 150 + 145 + 160 + 175 = 885K. Average = 885 / 6 = 147.5K."
+    },
+    {
+      "id": "n006-q06",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "A website generates revenue of €0.45 per visitor and incurs a cost of €0.30 per visitor."
+      },
+      "question": "What is the profit margin per visitor (profit / revenue × 100)?",
+      "options": ["30.00%", "40.00%", "35.00%", "33.33%"],
+      "correct": 3,
+      "explanation": "Profit per visitor = €0.45 - €0.30 = €0.15. Profit margin = 0.15 / 0.45 × 100 = 33.33%."
+    },
+    {
+      "id": "n006-q07",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "chart",
+        "chart_type": "line",
+        "title": "Annual Revenue Growth (€M)",
+        "data": [
+          {"label": "2020", "Revenue": 100},
+          {"label": "2021", "Revenue": 115},
+          {"label": "2022", "Revenue": 132},
+          {"label": "2023", "Revenue": 152},
+          {"label": "2024", "Revenue": 175}
+        ]
+      },
+      "question": "What is the CAGR of revenue from 2020 to 2024?",
+      "options": ["14.20%", "15.02%", "16.50%", "13.75%"],
+      "correct": 1,
+      "explanation": "CAGR = (175/100)^(1/4) - 1 = 1.75^0.25 - 1 ≈ 1.1502 - 1 = 0.1502 = 15.02%."
+    },
+    {
+      "id": "n006-q08",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "table",
+        "caption": "Exchange Rates",
+        "headers": ["Currency", "Rate to EUR"],
+        "rows": [
+          ["GBP", 0.86],
+          ["JPY", 130.5],
+          ["CHF", 0.95]
+        ]
+      },
+      "question": "A product costs €250 in Germany. What is the equivalent price in GBP?",
+      "options": ["£225", "£205", "£215", "£230"],
+      "correct": 2,
+      "explanation": "€250 × 0.86 GBP/EUR = £215."
+    },
+    {
+      "id": "n006-q09",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "A company has three departments: Sales (80 employees, average salary €55K), Engineering (120 employees, average salary €75K), Marketing (50 employees, average salary €60K)."
+      },
+      "question": "What is the overall average salary across all departments?",
+      "options": ["€68.0K", "€63.5K", "€70.0K", "€65.6K"],
+      "correct": 3,
+      "explanation": "Weighted average = (80×55 + 120×75 + 50×60) / (80+120+50) = (4,400 + 9,000 + 3,000) / 250 = 16,400 / 250 = €65.6K."
+    },
+    {
+      "id": "n006-q10",
+      "type": "numerical",
+      "stimulus": {
+        "kind": "text",
+        "content": "An investment returned 12% nominally last year. The inflation rate for the same period was 3.5%."
+      },
+      "question": "What was the real return of the investment after adjusting for inflation?",
+      "options": ["8.50%", "8.21%", "7.80%", "9.00%"],
+      "correct": 1,
+      "explanation": "Real return = (1 + nominal) / (1 + inflation) - 1 = 1.12 / 1.035 - 1 = 1.0821 - 1 = 0.0821 = 8.21%."
+    }
+  ]
+}

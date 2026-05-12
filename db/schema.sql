@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS tests (
+  id             TEXT PRIMARY KEY,
+  type           TEXT NOT NULL CHECK(type IN ('verbal', 'numerical', 'inductive')),
+  name           TEXT NOT NULL,
+  file_path      TEXT NOT NULL,
+  question_count INTEGER NOT NULL,
+  time_limit     INTEGER NOT NULL,
+  created_at     DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS attempts (
+  id           INTEGER PRIMARY KEY AUTOINCREMENT,
+  test_id      TEXT NOT NULL REFERENCES tests(id),
+  started_at   DATETIME DEFAULT CURRENT_TIMESTAMP,
+  completed_at DATETIME,
+  score        INTEGER,
+  total        INTEGER,
+  answers      TEXT DEFAULT '{}'
+);
+
+CREATE INDEX IF NOT EXISTS idx_attempts_test_id ON attempts(test_id);
+CREATE INDEX IF NOT EXISTS idx_attempts_completed ON attempts(completed_at);
